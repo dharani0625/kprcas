@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Info</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 300px;
+    }
+    h2 {
+      margin-bottom: 1rem;
+    }
+    .weather {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>🌦️ Weather in Chennai</h2>
+    <div class="weather" id="weatherInfo"></div>
+  </div>
+
+  <script>
+    // Static weather data for Chennai
+    const city = "Chennai";
+    const weatherData = {
+      temp: "32°C",
+      condition: "Cloudy",
+      wind: "10 km/h",
+      humidity: "78%",
+      pressure: "1012 hPa"
+    };
+
+    const info = `
+      <p>🌡️ Temperature: ${weatherData.temp}</p>
+      <p>☁️ Condition: ${weatherData.condition}</p>
+      <p>💨 Wind: ${weatherData.wind}</p>
+      <p>💧 Humidity: ${weatherData.humidity}</p>
+      <p>📈 Pressure: ${weatherData.pressure}</p>
+    `;
+
+    document.getElementById("weatherInfo").innerHTML = info;
+  </script>
+</body>
+</html>
